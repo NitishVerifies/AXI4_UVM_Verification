@@ -1,0 +1,26 @@
+# Simulation outputs
+sim/out/
+*.vcd
+*.vvp
+*.fst
+*.log
+*.ucdb
+
+# EDA tool artefacts
+work/
+csrc/
+simv
+simv.daidir/
+xcelium.d/
+cov_work/
+DVEfiles/
+*.vpd
+*.vdb
+*.fsdb
+*.diag
+*.key
+AN.DB
+novas.*
+transcript
+vsim.wlf
+urgReport/
